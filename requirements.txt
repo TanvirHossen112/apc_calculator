@@ -1,0 +1,4 @@
+# All dependencies are part of the Python standard library (Python 3.9+).
+# No external packages need to be installed.
+# tkinter ships with the standard CPython distribution.
+# On Debian/Ubuntu, if missing, run:  sudo apt install python3-tk
